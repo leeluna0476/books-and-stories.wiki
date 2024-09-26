@@ -48,7 +48,7 @@ Again I tried with hope, but I was too busy with other things to care about the 
 
 **Kevin**: (Impatiently) So? What happened?
 
-**Gabriel**: Thinking it was my last faithful seed, I thought that I should pursue the Word of the Lord, and prayed. The Lord told me what to do, one, by one, step by step. Then one day, something struck into my head. What I have been was that, I was growing MY tree. This is the LORD'S tree, and He told me to do with good card, but I have been acting too immaturely and mindlessly! (Kevin stares at his own pot) I followed the Lord's way and found it so easy and simple...... So the point is one: giving up my earthly faith and asking of the Lord.
+**Gabriel**: Thinking it was my last faithful seed, I thought that I should pursue the Word of the Lord, and prayed. The Lord told me what to do, one by one, step by step. Then one day, something struck into my head. What I have been was that, I was growing MY tree. This is the LORD'S tree, and He told me to do with good card, but I have been acting too immaturely and mindlessly! (Kevin stares at his own pot) I followed the Lord's way and found it so easy and simple...... So the point is one: giving up my earthly faith and asking of the Lord.
 
 **Kevin**: So you're saying that my tree is so thin because of my lack of faith? No way! I always watered my plant and basked it in the sun. I did my best! What's the problem?
 
