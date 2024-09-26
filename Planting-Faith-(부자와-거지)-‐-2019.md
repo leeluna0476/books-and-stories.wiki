@@ -44,7 +44,7 @@ I offer my tenth income to the Lord every week, and I make fasting prayer once a
 
 **Gabriel**: Then, I took other seeds and poured some soil. They did grow, so I thought I was doing a good job, and left them as they were. However, the soil was cheap and mised with pebbles and stones, so the roots dried up and died. I didn't even know what the proper soil was because it was only a short time after I planted the plant of faith. I was so upset. I thought I was working fine!
 
-Again I tried with hope, but I was too busy with other things to care about the tree. Then I left the tree responsible for my soul and always looked toward other goals first. It made a good start, but I didn't even know that tares and thorns were slowly growing beside the tree. When I saw my scarred, withered tree, I finally came to realize my condition...... (Signs) When I looked inside the bad that God gave me, I only had one seed left.
+Again I tried with hope, but I was too busy with other things to care about the tree. Then I left the tree responsible for my soul and always looked toward other goals first. It made a good start, but I didn't even know that tares and thorns were slowly growing beside the tree. When I saw my scarred, withered tree, I finally came to realize my condition...... (Signs) When I looked inside the bag that God gave me, I only had one seed left.
 
 **Kevin**: (Impatiently) So? What happened?
 
