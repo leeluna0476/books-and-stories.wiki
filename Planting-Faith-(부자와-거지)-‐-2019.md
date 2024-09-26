@@ -28,7 +28,7 @@ I offer my tenth income to the Lord every week, and I make fasting prayer once a
 
 ### S\#2
 
-(Kevin rises up and finds his flowerpot naturally. Sees his smallm withered tree and sighs)
+(Kevin rises up and finds his flowerpot naturally. Sees his small, withered tree and sighs)
 
 (Gabriel approaches signing and tying a large basket full of Holy fruits)
 
