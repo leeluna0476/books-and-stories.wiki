@@ -38,7 +38,7 @@ I offer my tenth income to the Lord every week, and I make fasting prayer once a
 
 **Kevin**: (Interrups) Stop, stop. I'm asking how your plant grew and bore fruits, while mine stays like this? (Shows his pot)
 
-**Gabriel**: Hmmm...... let me tell you how I grew my tree. Well, I didn't really do the job well from the first place. Once, I din't know what to do, so I thought they would grow up if I just sprinkle then on the side of the road...... (Recalling childish days) then the birds came over and took them all! Cock, cock...... (Gabriel laughs, but Kevin frowns)
+**Gabriel**: Hmmm...... let me tell you how I grew my tree. Well, I didn't really do the job well from the first place. Once, I didn't know what to do, so I thought they would grow up if I just sprinkle then on the side of the road...... (Recalling childish days) then the birds came over and took them all! Cock, cock...... (Gabriel laughs, but Kevin frowns)
 
 (Gabriel comes to the front and continues the story)
 
