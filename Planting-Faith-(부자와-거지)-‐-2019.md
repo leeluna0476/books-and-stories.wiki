@@ -1,6 +1,8 @@
 > **NSC 2019 Dramatic Dialogue**
 >
 > Written by Seo Jin Lee & Dong Wook Lee
+>
+> Please do not use the script without permission. If you wish to use it, please contact us via email (leeluna0476@daum.net) for prior approval.
 
 - Characters
   - Kevin, the rich man
