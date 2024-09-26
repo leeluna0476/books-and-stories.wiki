@@ -52,7 +52,7 @@ Again I tried with hope, but I was too busy with other things to care about the 
 
 **Kevin**: So you're saying that my tree is so thin because of my lack of faith? No way! I always watered my plant and basked it in the sun. I did my best! What's the problem?
 
-**Gabriel**: Um...... I can't say for sure, but think yourself. What did the Lord tell you when He gave you the seed bag? YOu must have been given the principle or advice of doing this.
+**Gabriel**: Um...... I can't say for sure, but think yourself. What did the Lord tell you when He gave you the seed bag? You must have been given the principle or advice of doing this.
 
 **Kevin**: (Thinks) I think He gave me a guideline.
 
