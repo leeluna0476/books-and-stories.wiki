@@ -8,7 +8,7 @@
 
 ---
 
-### S\#1
+## S\#1
 
 **Kevin**: I can do all things through Christ which strengtheneth me...... Ah! (Emotionally) The Word of God always gives me strength (lifts his arm) and comfort (places other hand on the chest). Dear Heavenly Father...... This blessed son is once more before your marvelous grace, that under this brand new day You allowed, I am here to worship your Holy name. Thank you for not leaving me to be like those lazy beggars and orphans starving in the streets. Your greate and unfailing love has brought it back to you.<br>
 
@@ -24,7 +24,7 @@ I offer my tenth income to the Lord every week, and I make fasting prayer once a
 
 (Sleeps in his chair, 5 seconds)
 
-### S\#2
+## S\#2
 
 (Kevin rises up and finds his flowerpot naturally. Sees his smallm withered tree and sighs)
 
