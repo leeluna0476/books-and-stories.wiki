@@ -9,6 +9,8 @@
 ---
 
 <details>
-<summary>서지리의 영문법교실</summary>
-- [Noun 명사](https://github.com/leeluna0476/books-and-stories/wiki/Noun-명사)
+    <summary><b>서지리의 영문법교실 📕</b></summary>
+    <ul>
+        <li><a href="https://github.com/leeluna0476/books-and-stories/wiki/Noun-명사">Noun 명사</a></li>
+    </ul>
 </details>
