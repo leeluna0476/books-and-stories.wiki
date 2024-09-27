@@ -3,8 +3,8 @@ There are several kinds of tenses.
 ### Past form of the verbs
 |Verb|Past|Past Participle|
 |---|---|---|
-|eat|ate| eaten|
-|study|studied|has/have/had studied|
+|eat|ate|eaten|
+|study|studied|studied|
 
 ## Tense
 
