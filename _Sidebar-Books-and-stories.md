@@ -8,5 +8,7 @@
 
 ---
 
-### 서지리의 영문법교실
+<details>
+<summary>서지리의 영문법교실</summary>
 - [Noun 명사](https://github.com/leeluna0476/books-and-stories/wiki/Noun-명사)
+</details>
