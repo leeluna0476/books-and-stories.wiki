@@ -1,7 +1,8 @@
 > 8품사 정도를 제외하고 대부분의 문법 용어를 영어로 사용할 것입니다.
+Noun is a word that names a person, place, thing, or idea.<br>
+명사는 사람, 장소, 사물, 개념 따위를 부르는 말이다.
 
-Nouns can be classified in serveral different ways.
-
+Nouns can be classified in serveral different ways.<br>
 명사는 여러가지 방식으로 분류될 수 있다.
 
 ## 명사의 종류 (class)
