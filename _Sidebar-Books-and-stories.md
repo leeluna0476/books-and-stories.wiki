@@ -12,6 +12,7 @@
     <summary><b>서지리의 영문법교실 📕</b></summary>
     <ul>
         <li><a href="https://github.com/leeluna0476/books-and-stories/wiki/Noun-명사">Noun 명사</a></li>
+        <li><a href="https://github.com/leeluna0476/books-and-stories/wiki/Tense-시제">Tense 시제</a></li>
     </ul>
 </details>
 <br>
