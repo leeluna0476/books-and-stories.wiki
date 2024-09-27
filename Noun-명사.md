@@ -100,6 +100,8 @@ Example: son
 -   Although she is not my real mother, she called me her son.
 -   direct object를 다시 명명한다.
 
+---
+
 ### predicate nominative, appositive, 그리고 object complement의 차이?
 
 -   predicate nominative는 **주어**를, object complement는 **direct object**를(이름부터 object complement이다), appositive는 **아무 명사**를 따라온다.
