@@ -1,6 +1,6 @@
 There are several kinds of tenses.
 
-### Past form of the verbs
+### Past form of verbs
 |Verb|Past|Past Participle|
 |---|---|---|
 |eat|ate|eaten|
