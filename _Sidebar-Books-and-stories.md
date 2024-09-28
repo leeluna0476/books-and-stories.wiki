@@ -1,7 +1,7 @@
 ### <u>[Home](https://github.com/leeluna0476/books-and-stories/wiki)</u>
 
 ## 독서감상문 (Books)
-- [1984 (조지 오웰)](https://github.com/leeluna0476/books-and-stories/wiki/1984)
+- [1984 (조지 오웰)](https://github.com/leeluna0476/books-and-stories/wiki/1984-(조지-오웰))
 - [2022학년도 수능 예시문항](https://github.com/leeluna0476/books-and-stories/wiki/2022학년도-수능-예시문항)
 - [2021학년도 수능](https://github.com/leeluna0476/books-and-stories/wiki/2021학년도-수능)
 ## 자작 自作 (Stories)
