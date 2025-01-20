@@ -12,7 +12,7 @@
 
 ### S\#1
 
-**Kevin**: I can do all things through Christ which strengtheneth me...... Ah! (Emotionally) The Word of God always gives me strength (lifts his arm) and comfort (places other hand on the chest). Dear Heavenly Father...... This blessed son is once more before your marvelous grace, that under this brand new day You allowed, I am here to worship your Holy name. Thank you for not leaving me to be like those lazy beggars and orphans starving in the streets. Your great and unfailing love has brought it back to you.<br>
+**Kevin**: I can do all things through Christ which strengtheneth me...... Ah! (Emotionally) The Word of God always gives me strength (lifts his arm) and comfort (places other hand on the chest). Dear Heavenly Father...... This blessed son is once more before your marvelous grace, that under this brand new day You allowed, I am here to worship Your Holy name. Thank you for not leaving me to be like those lazy beggars and orphans starving in the streets. Your great and unfailing love has brought it back to you.<br>
 
 I offer my tenth income to the Lord every week, and I make fasting prayer once a month. You know everything, don't you? Oh, and every week, I donate 10 million dollars to refugee centers and orphanages. BUT! I don't miss any of that, because only the Lord knows. I am thrilled to think of the greate prize and the crown of victory for me when I'll see you in your great mansion! Surely you can't even figure out how much you should pay. Right? (Gabriel approaches)
 
@@ -96,4 +96,4 @@ Again I tried with hope, but I was too busy with other things to care about the 
 
 (Goes outside) Hey, Gabriel! Aren't you so tired? I am sorry for my decision yesterday. Now, I want to offer you a dinner party today night! Oh, and I better visit the orphanage since I don't have busy schedules. I would like to share this joyful truth to anyone!
 
-(Final word to the audience) (**Kevin**) Do you know the one who made you, and came into this world to save your life? (**Gabriel**) We, being so sinful, can be saved only through His blood. (**Kevin**) He totally changed my life, when I was so foolish even just a while ago. (**Gabriel**) You too can be His everlasting children if you just belive in Him. (**Together**) Oh Hallelujah! Praise the Lord!
+(Final word to the audience) (**Kevin**) Do you know the one who made you, and came into this world to save your life? (**Gabriel**) We, being so sinful, can be saved only through His blood. (**Kevin**) He totally changed my life, when I was so foolish even just a while ago. (**Gabriel**) You too can be His everlasting children if you just believe in Him. (**Together**) Oh Hallelujah! Praise the Lord!
