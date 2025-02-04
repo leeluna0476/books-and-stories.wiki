@@ -6,6 +6,7 @@
 - [수능 기출](https://github.com/leeluna0476/books-and-stories/wiki/수능-기출)
 ## 자작 自作 (Stories)
 - [Planting Faith (부자와 거지) - 2019](https://github.com/leeluna0476/books-and-stories/wiki/Planting-Faith-(부자와-거지)-‐-2019)
+- [Life of a Chicken - 2020](https://github.com/leeluna0476/books-and-stories/wiki/Life-of-a-chicken---2020)
 
 ---
 
