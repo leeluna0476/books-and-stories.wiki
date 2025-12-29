@@ -18,7 +18,7 @@ I offer my tenth income to the Lord every week, and I make fasting prayer once a
 
 **Gabriel**: Lord! Please forgive me! I am a sinner of all sinners!
 
-**Kevin**: Well, well, well? Who is this? This poor beggar Gabriel! Father, I once again thank you that I am not like this poor beggar Gabriel. Hey, you. You are disturbing my quite time with God. Sinners like you are not allowed to enter this Holy Temple. Now do not defile this time of holy prayer and get out!
+**Kevin**: Well, well, well? Who is this? This poor beggar Gabriel! Father, I once again thank you that I am not like this poor beggar Gabriel. Hey, you. You are disturbing my quiet time with God. Sinners like you are not allowed to enter this Holy Temple. Now do not defile this time of holy prayer and get out!
 
 (Gabriel leaves, still mourning loudly)
 
